@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 499.2511 490.9267"
+   width="499.251px"
+   height="490.927px"
+   preserveAspectRatio="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="github.svg"
+   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.1983203"
+     inkscape:cx="-272.2868"
+     inkscape:cy="-234.46919"
+     inkscape:window-width="1472"
+     inkscape:window-height="832"
+     inkscape:window-x="0"
+     inkscape:window-y="37"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     fill-rule="evenodd"
+     clip-rule="evenodd"
+     d="M 249.834 0 C 111.685 0 0 112.504 0 251.686 C 0 362.942 71.562 457.117 170.831 490.449 C 183.243 492.955 187.788 485.034 187.788 478.371 C 187.788 472.536 187.38 452.536 187.38 431.696 C 117.883 446.701 103.411 401.694 103.411 401.694 C 92.242 372.525 75.694 365.028 75.694 365.028 C 52.948 349.61 77.351 349.61 77.351 349.61 C 102.583 351.277 115.822 375.445 115.822 375.445 C 138.155 413.778 174.14 402.947 188.617 396.278 C 190.683 380.027 197.306 368.776 204.338 362.528 C 148.909 356.693 90.591 335.026 90.591 238.349 C 90.591 210.847 100.512 188.346 116.231 170.847 C 113.751 164.598 105.063 138.758 118.717 104.173 C 118.717 104.173 139.811 97.504 187.375 130.009 C 207.737 124.5 228.74 121.698 249.834 121.673 C 270.929 121.673 292.433 124.593 312.29 130.009 C 359.858 97.504 380.952 104.173 380.952 104.173 C 394.606 138.758 385.913 164.598 383.433 170.847 C 399.567 188.346 409.078 210.847 409.078 238.349 C 409.078 335.026 350.761 356.273 294.918 362.528 C 304.021 370.444 311.875 385.442 311.875 409.196 C 311.875 442.947 311.466 470.035 311.466 478.365 C 311.466 485.034 316.017 492.955 328.423 490.454 C 427.692 457.112 499.25 362.942 499.25 251.686 C 499.659 112.504 387.57 0 249.834 0 Z"
+     style="fill:#e0e0e0;fill-opacity:1"
+     id="object-0"
+     transform="matrix(1, 0, 0, 1, 5.684341886080802e-14, 7.105427357601002e-15)" />
+</svg>
